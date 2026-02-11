@@ -3,25 +3,27 @@ const noButton = document.getElementById("noButton");
 const overlay = document.getElementById("overlay");
 const overlayClose = document.getElementById("overlayClose");
 const heartContainer = document.getElementById("heartContainer");
-const card = document.querySelector(".card");
+const buttonsRow = document.querySelector(".buttons");
 
-// Make the "No" button wander around the screen inside the card
+// Make the "No" button wander, but always stay inside the buttons row,
+// which itself lives safely inside the Valentine card box.
 function moveNoButton() {
-  // Position relative to the Valentine card so it always stays inside
+  // The buttons row is the positioning container
+  buttonsRow.style.position = "relative";
   noButton.style.position = "absolute";
 
-  const cardWidth = card.clientWidth;
-  const cardHeight = card.clientHeight;
+  const rowWidth = buttonsRow.clientWidth;
+  const rowHeight = buttonsRow.clientHeight;
   const btnWidth = noButton.offsetWidth;
   const btnHeight = noButton.offsetHeight;
 
-  const paddingX = 12;
-  const paddingY = 12;
+  const paddingX = 4;
+  const paddingY = 4;
 
   const minX = paddingX;
-  const maxX = Math.max(minX, cardWidth - btnWidth - paddingX);
+  const maxX = Math.max(minX, rowWidth - btnWidth - paddingX);
   const minY = paddingY;
-  const maxY = Math.max(minY, cardHeight - btnHeight - paddingY);
+  const maxY = Math.max(minY, rowHeight - btnHeight - paddingY);
 
   const randomX = Math.random() * (maxX - minX) + minX;
   const randomY = Math.random() * (maxY - minY) + minY;
