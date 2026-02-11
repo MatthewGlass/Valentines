@@ -90,10 +90,9 @@ main.container {
 .buttons {
   display: flex;
   align-items: center;
-   justify-content: center;
+  justify-content: center;
   gap: 16px;
   flex-wrap: wrap;
-  position: relative;
   min-height: 64px; /* space for the wandering No button */
 }
 
@@ -356,8 +355,6 @@ main.container {
   .btn {
     flex: 1 1 auto;
     text-align: center;
-    font-size: 1rem;
-    padding: 12px 18px;
   }
 
   .btn-no {
