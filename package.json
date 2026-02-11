@@ -1,0 +1,19 @@
+{
+  "name": "kirsten-valentine-site",
+  "version": "1.0.0",
+  "description": "A playful Valentine’s Day invitation site for Kirsten.",
+  "private": true,
+  "scripts": {
+    "start": "npx serve ."
+  },
+  "keywords": [
+    "valentine",
+    "kirsten",
+    "static-site"
+  ],
+  "author": "",
+  "license": "UNLICENSED",
+  "dependencies": {},
+  "devDependencies": {}
+}
+
