@@ -43,8 +43,8 @@ noButton.addEventListener("click", (e) => {
 // Start wandering shortly after page load and keep going
 setTimeout(() => {
   moveNoButton();
-  // move a bit faster
-  setInterval(moveNoButton, 1100);
+  // move at double speed
+  setInterval(moveNoButton, 550);
 }, 700);
 
 function createFloatingHeart(x, y) {
